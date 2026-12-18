@@ -48,7 +48,7 @@ Exploring AI-powered applications, personal voice assistants and smart automatio
 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
