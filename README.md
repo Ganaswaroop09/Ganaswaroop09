@@ -1,45 +1,48 @@
 🌌 Hey, I'm Gana!
 
-<h3 align="center">
-  🚀 Aspiring Developer • 🎮 Game Creator • 🤖 AI Explorer
-</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Learning+Today%2C+Building+Tomorrow" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF00C8&height=200&section=header&text=GANA&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF00C8&height=160&section=header&text=GANA&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" alt="Gana banner"/>
 </p>
 
 👨‍💻 About Me
 
-- 🎓 Student passionate about technology and programming.
+- 🎓 Student passionate about technology.
 - 🌱 Currently learning HTML and C.
-- 🤖 Exploring AI-powered applications and automation.
-- 🎮 Creating my own games and interactive experiences.
-- 💡 Interested in web development and app development.
-- 🚀 Always experimenting, learning and building new things.
+- 🤖 Exploring AI-powered applications.
+- 🎮 Creating games and interactive experiences.
+- 💡 Interested in web and app development.
+- 🚀 Always learning and building something new.
 
 ⚡ Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,c,js,github,git,vscode,vercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,c,js,github,git,vscode,vercel&theme=dark" width="100%" alt="Technology icons"/>
 </p>
 
 🚀 My Projects
 
-🎮 "Glass Balance 3D" (https://github.com/Ganaswaroop09/GlassBalance3D)
+🎮 Glass Balance 3D
 
-A 3D ball-balancing game featuring a red glass bridge, manual controls, 360° camera movement and challenging floating pathways.
+A 3D ball-balancing game featuring a glass bridge, manual controls and 360° camera movement.
 
-🌐 "Play the game" (https://glassbalance3d.vercel.app/)
+<p align="center">
+  <a href="https://github.com/Ganaswaroop09/GlassBalance3D">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://glassbalance3d.vercel.app/">
+    <img src="https://img.shields.io/badge/PLAY_GAME-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
 
 🌍 Gana Planet
 
 A cartoon-style 2D adventure platformer featuring multiple worlds, challenging levels, enemies and boss battles.
 
-<sub>🚧 Personal game project in development.</sub>
+🚧 Personal game project in development.
 
 🤖 AI & Automation
 
@@ -48,36 +51,39 @@ Exploring AI-powered applications, personal voice assistants and smart automatio
 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub statistics"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top languages"/>
 </p>
 
 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ganaswaroop09&theme=tokyonight&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=Ganaswaroop09&theme=tokyonight&hide_border=true" width="100%" alt="Contribution streak"/>
 </p>
 
 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ganaswaroop09/Ganaswaroop09/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ganaswaroop09/Ganaswaroop09/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 </p>
 
 🌐 Connect With Me
 
-<p align="center">   <a href="https://github.com/Ganaswaroop09">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
+<p align="center">
+  <a href="https://github.com/Ganaswaroop09">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
-<h3 align="center">
-  ✨ DREAM • LEARN • BUILD • REPEAT ✨
-</h3>
+<h3 align="center">✨ DREAM • LEARN • BUILD • REPEAT ✨</h3>
+
+<p align="center">Thanks for visiting my profile! ⭐</p>
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF00C8&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF00C8&height=90&section=footer" width="100%" alt="Footer banner"/>
 </p>
