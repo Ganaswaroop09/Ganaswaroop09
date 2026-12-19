@@ -64,6 +64,10 @@ Personal game project in development.
   <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&hide_border=false" width="100%" alt="Most used languages by share"/></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/snake.svg" width="100%" alt="A year of contributions, drawn as a snake moving through the grid"/></a>
+</p>
+
 ---
 
 <p align="center">
