@@ -70,14 +70,6 @@ Personal game project in development.
 
 ---
 
-### C O N N E C T   W I T H   M E
-
-<p align="center">
-  <a href="https://github.com/Ganaswaroop09"><img src="assets/link-github.svg" alt="GitHub"/></a>
-</p>
-
----
-
 <p align="center">
   <a href="https://github.com/Ganaswaroop09"><img src="assets/colophon.svg" width="100%" alt="Dream, learn, build, repeat"/></a>
 </p>
