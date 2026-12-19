@@ -2,13 +2,13 @@
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=22&duration=3000&pause=1200&color=E8E2D6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=22&duration=3000&pause=1200&color=E8E2D6&background=0B0B0C&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0B0B0C&height=160&section=header&text=GANA&fontSize=55&fontColor=E8E2D6&fontFamily=Instrument%20Serif,%20Georgia,%20serif&animation=fadeIn" width="100%" alt="Gana banner"/>
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0C&height=160&section=header&text=GANA&fontSize=55&fontColor=E8E2D6&fontFamily=Instrument%20Serif,%20Georgia,%20serif" width="100%" alt="Gana banner"/>
   </a>
 </p>
 
@@ -105,6 +105,6 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0B0B0C&height=90&section=footer" width="100%" alt="Footer banner"/>
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0C&height=90&section=footer" width="100%" alt="Footer banner"/>
   </a>
 </p>
