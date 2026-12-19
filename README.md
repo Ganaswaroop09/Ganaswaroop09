@@ -30,6 +30,8 @@
 
 A 3D ball-balancing game featuring a glass bridge, manual controls and 360° camera movement.
 
+<sub>Three.js · JavaScript · Kotlin WebView · Vercel</sub>
+
 <p>
   <a href="https://github.com/Ganaswaroop09/GlassBalance3D"><img src="assets/link-view.svg" alt="View Glass Balance 3D source on GitHub"/></a>
   &nbsp;&nbsp;&nbsp;
@@ -41,6 +43,8 @@ A 3D ball-balancing game featuring a glass bridge, manual controls and 360° cam
 A cartoon-style 2D adventure platformer featuring multiple worlds, challenging levels, enemies and boss battles.
 
 Personal game project in development.
+
+<sub>React · Canvas 2D · Vercel</sub>
 
 <p>
   <a href="https://gana-planet.vercel.app"><img src="assets/link-play.svg" alt="Play Gana Planet"/></a>
@@ -79,3 +83,5 @@ Personal game project in development.
 </p>
 
 <p align="center">Thanks for visiting my profile!</p>
+
+<p align="center"><sub><a href="mailto:karrigana13@gmail.com">karrigana13@gmail.com</a> · <a href="https://www.linkedin.com/in/karri-gana-swaroop-72a986435">LinkedIn</a></sub></p>
