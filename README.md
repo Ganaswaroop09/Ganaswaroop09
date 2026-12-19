@@ -11,7 +11,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Student passionate about technology.
-- 🌱 Currently learning JavaScript, TypeScript and Kotlin.
+- 🌱 Currently learning by building real projects.
 - 🤖 Exploring AI-powered applications, personal voice assistants and smart automation ideas.
 - 🎮 Creating games and interactive experiences.
 - 💡 Interested in web and app development.
