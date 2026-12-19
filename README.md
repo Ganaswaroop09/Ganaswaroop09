@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09"><img src="assets/masthead.svg" width="100%" alt="Gana banner"/></a>
-  <a href="https://github.com/Ganaswaroop09"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=26&duration=3000&pause=1200&color=1A1A17&background=F6F2E9&center=true&vCenter=true&height=70&width=440&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/></a>
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/masthead.svg" width="100%" alt="Gana Swaroop - AI, data science, builder"/></a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=26&duration=3000&pause=1200&color=1A1A17&background=F6F2E9&center=true&vCenter=true&height=70&width=440&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Animated line: Welcome to my GitHub! Building ideas into reality. Exploring AI and technology. Dream big. Build big!"/></a>
 </p>
 
 ---
@@ -19,7 +19,7 @@
 ### T E C H N O L O G I E S   &   T O O L S
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09"><img src="assets/tools.svg" width="100%" alt="Technology icons"/></a>
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/tools.svg" width="100%" alt="Technology icons: HTML, CSS, JavaScript, TypeScript, React, GitHub, Git, VS Code and Vercel"/></a>
 </p>
 
 ---
@@ -53,15 +53,15 @@ Personal game project in development.
 ### G I T H U B   A N A L Y T I C S
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&icon_color=8C3B2E&ring_color=8C3B2E&hide_border=false" width="100%" alt="GitHub statistics"/></a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&icon_color=8C3B2E&ring_color=8C3B2E&hide_border=false" width="100%" alt="GitHub statistics: stars, commits, pull requests, issues and contributions"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&hide_border=false" width="100%" alt="Top languages"/></a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&hide_border=false" width="100%" alt="Most used languages by share"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09"><img src="https://streak-stats.demolab.com?user=Ganaswaroop09&background=F6F2E9&border=D9D1C1&ring=8C3B2E&fire=8C3B2E&currStreakNum=1A1A17&sideNums=1A1A17&currStreakLabel=5C5850&sideLabels=5C5850&dates=8A857C&hide_border=false" width="100%" alt="Contribution streak"/></a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://streak-stats.demolab.com?user=Ganaswaroop09&background=F6F2E9&border=D9D1C1&ring=8C3B2E&fire=8C3B2E&currStreakNum=1A1A17&sideNums=1A1A17&currStreakLabel=5C5850&sideLabels=5C5850&dates=8A857C&hide_border=false" width="100%" alt="Contribution streak: current streak, longest streak and total contributions"/></a>
 </p>
 
 ---
