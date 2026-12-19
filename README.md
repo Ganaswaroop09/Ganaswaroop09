@@ -84,4 +84,6 @@ Personal game project in development.
 
 <p align="center">Thanks for visiting my profile!</p>
 
-<p align="center"><sub><a href="mailto:karrigana13@gmail.com">karrigana13@gmail.com</a> · <a href="https://www.linkedin.com/in/karri-gana-swaroop-72a986435">LinkedIn</a></sub></p>
+<p align="center">
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/icon-github.svg" width="44" height="44" alt="GitHub"/></a>&emsp;<a href="https://www.linkedin.com/in/karri-gana-swaroop-72a986435"><img src="assets/icon-linkedin.svg" width="44" height="44" alt="LinkedIn"/></a>&emsp;<a href="mailto:karrigana13@gmail.com"><img src="assets/icon-mail.svg" width="44" height="44" alt="Email"/></a>
+</p>
