@@ -110,10 +110,10 @@ def build():
                hx - r * 0.7, hy - r * 0.6, r * 0.5, PAPER,
                hx - r * 0.7, hy + r * 0.6, r * 0.5, PAPER))
 
-    header = ('<text x="%d" y="34" font-family="IS,Georgia,serif" font-size="21" letter-spacing="2.6" '
+    header = ('<text x="%d" y="34" font-family="IS,Georgia,serif" font-size="24" letter-spacing="2.8" '
               'fill="%s">%d CONTRIBUTIONS</text>' % (mx, INK, total))
-    span = ('<text x="%d" y="34" text-anchor="end" font-family="IS,Georgia,serif" font-size="14" '
-            'letter-spacing="2.2" fill="%s">%s \u2014 %s</text>'
+    span = ('<text x="%d" y="34" text-anchor="end" font-family="IS,Georgia,serif" font-size="16" '
+            'letter-spacing="2.4" fill="%s">%s \u2014 %s</text>'
             % (W - mx, GREY,
                first.strftime("%b %Y").upper(),
                datetime.date.fromisoformat(dates[-1]).strftime("%b %Y").upper()))
@@ -122,9 +122,9 @@ def build():
     lx = mx + 52
     legend = "".join('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="%s" fill-opacity="%.2f"/>'
                      % (lx + i * step, legend_y, r, INK, opac[i]) for i in range(5))
-    legend_text = ('<text x="%d" y="%d" font-family="IS,Georgia,serif" font-size="13" letter-spacing="2.2" '
+    legend_text = ('<text x="%d" y="%d" font-family="IS,Georgia,serif" font-size="14" letter-spacing="2.4" '
                    'fill="%s">LESS</text>'
-                   '<text x="%.2f" y="%d" font-family="IS,Georgia,serif" font-size="13" letter-spacing="2.2" '
+                   '<text x="%.2f" y="%d" font-family="IS,Georgia,serif" font-size="14" letter-spacing="2.4" '
                    'fill="%s">MORE</text>'
                    % (mx, legend_y + 4, GREY, lx + 4 * step + 30, legend_y + 4, GREY))
 
