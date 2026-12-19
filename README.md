@@ -2,13 +2,13 @@
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=22&duration=3000&pause=1200&color=E8E2D6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF00C8&height=160&section=header&text=GANA&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" alt="Gana banner"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0B0B0C&height=160&section=header&text=GANA&fontSize=55&fontColor=E8E2D6&fontFamily=Instrument%20Serif,%20Georgia,%20serif&animation=fadeIn" width="100%" alt="Gana banner"/>
   </a>
 </p>
 
@@ -37,10 +37,10 @@ A 3D ball-balancing game featuring a glass bridge, manual controls and 360° cam
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09/GlassBalance3D">
-    <img src="https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white" alt="View Glass Balance 3D source on GitHub"/>
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-3A3733?style=for-the-badge&logo=github&logoColor=E8E2D6&labelColor=0B0B0C" alt="View Glass Balance 3D source on GitHub"/>
   </a>
   <a href="https://glassbalance3d.vercel.app/">
-    <img src="https://img.shields.io/badge/PLAY_GAME-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Glass Balance 3D"/>
+    <img src="https://img.shields.io/badge/PLAY_GAME-C8622A?style=for-the-badge&logo=vercel&logoColor=0B0B0C&labelColor=0B0B0C" alt="Play Glass Balance 3D"/>
   </a>
 </p>
 
@@ -52,10 +52,10 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 
 <p align="center">
   <a href="https://gana-planet.vercel.app">
-    <img src="https://img.shields.io/badge/PLAY_GAME-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Gana Planet"/>
+    <img src="https://img.shields.io/badge/PLAY_GAME-C8622A?style=for-the-badge&logo=vercel&logoColor=0B0B0C&labelColor=0B0B0C" alt="Play Gana Planet"/>
   </a>
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://img.shields.io/badge/PRIVATE_SOURCE-6E40C9?style=for-the-badge&logo=github&logoColor=white" alt="Gana Planet source is private"/>
+    <img src="https://img.shields.io/badge/PRIVATE_SOURCE-2A2724?style=for-the-badge&logo=github&logoColor=8A857C&labelColor=0B0B0C" alt="Gana Planet source is private"/>
   </a>
 </p>
 
@@ -63,13 +63,13 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub statistics"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&bg_color=0B0B0C&border_color=3A3733&title_color=E8E2D6&text_color=A8A29A&icon_color=C8622A&hide_border=false" width="100%" alt="GitHub statistics"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top languages"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&bg_color=0B0B0C&border_color=3A3733&title_color=E8E2D6&text_color=A8A29A&icon_color=C8622A&hide_border=false" width="100%" alt="Top languages"/>
   </a>
 </p>
 
@@ -77,7 +77,7 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://streak-stats.demolab.com?user=Ganaswaroop09&theme=tokyonight&hide_border=true" width="100%" alt="Contribution streak"/>
+    <img src="https://streak-stats.demolab.com?user=Ganaswaroop09&background=0B0B0C&border=3A3733&ring=C8622A&fire=C8622A&currStreakNum=E8E2D6&sideNums=E8E2D6&currStreakLabel=A8A29A&sideLabels=A8A29A&dates=6E6A64&hide_border=false" width="100%" alt="Contribution streak"/>
   </a>
 </p>
 
@@ -93,7 +93,7 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-3A3733?style=for-the-badge&logo=github&logoColor=E8E2D6&labelColor=0B0B0C" alt="GitHub"/>
   </a>
 </p>
 
@@ -105,6 +105,6 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 
 <p align="center">
   <a href="https://github.com/Ganaswaroop09">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF00C8&height=90&section=footer" width="100%" alt="Footer banner"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0B0B0C&height=90&section=footer" width="100%" alt="Footer banner"/>
   </a>
 </p>
