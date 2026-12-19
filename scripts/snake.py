@@ -58,15 +58,19 @@ def build():
     first = datetime.date.fromisoformat(dates[0])
     start = first - datetime.timedelta(days=(first.weekday() + 1) % 7)   # grid begins on a Sunday
     cols = ((datetime.date.fromisoformat(dates[-1]) - start).days // 7) + 1
+    WEEKS = 26                      # the last half-year: every cell is twice the size of a full-year grid
+    if cols > WEEKS:
+        start = start + datetime.timedelta(weeks=cols - WEEKS)
+        cols = WEEKS
     total = sum(days.values())
 
     W = 660
-    mx = 30
+    mx = 26
     pitch = (W - 2 * mx) / (cols - 1)
-    r = pitch * 0.25
-    grid_top = 62.0
-    legend_y = grid_top + 6 * pitch + 30
-    H = int(round(legend_y + 20))
+    r = pitch * 0.30
+    grid_top = 84.0
+    legend_y = grid_top + 6 * pitch + 38
+    H = int(round(legend_y + 22))
 
     def cell(date):
         d = datetime.date.fromisoformat(date)
@@ -74,10 +78,10 @@ def build():
                 grid_top + ((d.weekday() + 1) % 7) * pitch)
 
     # the body: one smooth glide across the year, head at the newest week
-    body_w = r * 1.75
-    amp = 1.7 * pitch
-    lam = 13.0 * pitch
-    x_end = mx + (cols - 2) * pitch
+    body_w = r * 1.7
+    amp = 1.25 * pitch
+    lam = 5.6 * pitch
+    x_end = mx + (cols - 1.5) * pitch
     x_start = mx - 3.0 * pitch
     steps = 320
     curve = []
@@ -88,7 +92,7 @@ def build():
 
     def covered(x, y):
         near = [cy for cx, cy in curve if abs(cx - x) < pitch * 1.2]
-        return bool(near) and min(abs(y - cy) for cy in near) < body_w * 0.9
+        return bool(near) and min(abs(y - cy) for cy in near) < body_w * 0.72
 
     opac = {0: 0.085, 1: 0.32, 2: 0.5, 3: 0.7, 4: 0.9}
     dots = []
@@ -110,12 +114,12 @@ def build():
                hx - r * 0.7, hy - r * 0.6, r * 0.5, PAPER,
                hx - r * 0.7, hy + r * 0.6, r * 0.5, PAPER))
 
-    header = ('<text x="%d" y="34" font-family="IS,Georgia,serif" font-size="24" letter-spacing="2.8" '
+    header = ('<text x="%d" y="40" font-family="IS,Georgia,serif" font-size="27" letter-spacing="3.0" '
               'fill="%s">%d CONTRIBUTIONS</text>' % (mx, INK, total))
-    span = ('<text x="%d" y="34" text-anchor="end" font-family="IS,Georgia,serif" font-size="16" '
+    span = ('<text x="%d" y="40" text-anchor="end" font-family="IS,Georgia,serif" font-size="18" '
             'letter-spacing="2.4" fill="%s">%s \u2014 %s</text>'
             % (W - mx, GREY,
-               first.strftime("%b %Y").upper(),
+               start.strftime("%b %Y").upper(),
                datetime.date.fromisoformat(dates[-1]).strftime("%b %Y").upper()))
 
     step = r * 3.6
