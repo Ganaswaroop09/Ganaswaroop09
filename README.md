@@ -45,7 +45,7 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 🚧 Personal game project in development.
 
 <p align="center">
-  <a href="https://gana-planet-gana15.vercel.app">
+  <a href="https://gana-planet.vercel.app">
     <img src="https://img.shields.io/badge/PLAY_GAME-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Gana Planet"/>
   </a>
   <img src="https://img.shields.io/badge/PRIVATE_SOURCE-6E40C9?style=for-the-badge&logo=github&logoColor=white" alt="Gana Planet source is private"/>
