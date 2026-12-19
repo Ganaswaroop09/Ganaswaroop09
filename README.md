@@ -64,10 +64,6 @@ Personal game project in development.
   <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&hide_border=false" width="100%" alt="Most used languages by share"/></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Ganaswaroop09"><img src="https://streak-stats.demolab.com?user=Ganaswaroop09&background=F6F2E9&border=D9D1C1&ring=8C3B2E&fire=8C3B2E&currStreakNum=1A1A17&sideNums=1A1A17&currStreakLabel=5C5850&sideLabels=5C5850&dates=8A857C&hide_border=false" width="100%" alt="Contribution streak: current streak, longest streak and total contributions"/></a>
-</p>
-
 ---
 
 <p align="center">
