@@ -54,7 +54,9 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub statistics"/>
+  <a href="https://github.com/Ganaswaroop09">
+    <img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub statistics"/>
+  </a>
 </p>
 
 <p align="center">
