@@ -1,10 +1,6 @@
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="assets/masthead.svg" width="100%" alt="Gana banner"/>
-  </a>
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=26&duration=3000&pause=1200&color=1A1A17&background=F6F2E9&center=true&vCenter=true&height=70&width=440&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/masthead.svg" width="100%" alt="Gana banner"/></a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&weight=400&size=26&duration=3000&pause=1200&color=1A1A17&background=F6F2E9&center=true&vCenter=true&height=70&width=440&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Exploring+AI+and+Technology;Dream+Big.+Build+Big!" width="100%" alt="Typing animation"/></a>
 </p>
 
 ---
@@ -23,9 +19,7 @@
 ### T E C H N O L O G I E S   &   T O O L S
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="assets/tools.svg" width="100%" alt="Technology icons"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/tools.svg" width="100%" alt="Technology icons"/></a>
 </p>
 
 ---
@@ -37,13 +31,9 @@
 A 3D ball-balancing game featuring a glass bridge, manual controls and 360° camera movement.
 
 <p>
-  <a href="https://github.com/Ganaswaroop09/GlassBalance3D">
-    <img src="assets/link-view.svg" alt="View Glass Balance 3D source on GitHub"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09/GlassBalance3D"><img src="assets/link-view.svg" alt="View Glass Balance 3D source on GitHub"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://glassbalance3d.vercel.app/">
-    <img src="assets/link-play.svg" alt="Play Glass Balance 3D"/>
-  </a>
+  <a href="https://glassbalance3d.vercel.app/"><img src="assets/link-play.svg" alt="Play Glass Balance 3D"/></a>
 </p>
 
 ### Gana Planet
@@ -53,13 +43,9 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
 Personal game project in development.
 
 <p>
-  <a href="https://gana-planet.vercel.app">
-    <img src="assets/link-play.svg" alt="Play Gana Planet"/>
-  </a>
+  <a href="https://gana-planet.vercel.app"><img src="assets/link-play.svg" alt="Play Gana Planet"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="assets/link-private.svg" alt="Gana Planet source is private"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/link-private.svg" alt="Gana Planet source is private"/></a>
 </p>
 
 ---
@@ -67,21 +53,15 @@ Personal game project in development.
 ### G I T H U B   A N A L Y T I C S
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&icon_color=8C3B2E&ring_color=8C3B2E&hide_border=false" width="100%" alt="GitHub statistics"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api?username=Ganaswaroop09&show_icons=true&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&icon_color=8C3B2E&ring_color=8C3B2E&hide_border=false" width="100%" alt="GitHub statistics"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&hide_border=false" width="100%" alt="Top languages"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganaswaroop09&layout=compact&bg_color=F6F2E9&border_color=D9D1C1&title_color=1A1A17&text_color=5C5850&hide_border=false" width="100%" alt="Top languages"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="https://streak-stats.demolab.com?user=Ganaswaroop09&background=F6F2E9&border=D9D1C1&ring=8C3B2E&fire=8C3B2E&currStreakNum=1A1A17&sideNums=1A1A17&currStreakLabel=5C5850&sideLabels=5C5850&dates=8A857C&hide_border=false" width="100%" alt="Contribution streak"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="https://streak-stats.demolab.com?user=Ganaswaroop09&background=F6F2E9&border=D9D1C1&ring=8C3B2E&fire=8C3B2E&currStreakNum=1A1A17&sideNums=1A1A17&currStreakLabel=5C5850&sideLabels=5C5850&dates=8A857C&hide_border=false" width="100%" alt="Contribution streak"/></a>
 </p>
 
 ---
@@ -89,17 +69,13 @@ Personal game project in development.
 ### C O N N E C T   W I T H   M E
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="assets/link-github.svg" alt="GitHub"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/link-github.svg" alt="GitHub"/></a>
 </p>
 
 ---
 
 <p align="center">
-  <a href="https://github.com/Ganaswaroop09">
-    <img src="assets/colophon.svg" width="100%" alt="Dream, learn, build, repeat"/>
-  </a>
+  <a href="https://github.com/Ganaswaroop09"><img src="assets/colophon.svg" width="100%" alt="Dream, learn, build, repeat"/></a>
 </p>
 
 <p align="center">Thanks for visiting my profile!</p>
