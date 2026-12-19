@@ -54,7 +54,9 @@ A cartoon-style 2D adventure platformer featuring multiple worlds, challenging l
   <a href="https://gana-planet.vercel.app">
     <img src="https://img.shields.io/badge/PLAY_GAME-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Gana Planet"/>
   </a>
-  <img src="https://img.shields.io/badge/PRIVATE_SOURCE-6E40C9?style=for-the-badge&logo=github&logoColor=white" alt="Gana Planet source is private"/>
+  <a href="https://github.com/Ganaswaroop09">
+    <img src="https://img.shields.io/badge/PRIVATE_SOURCE-6E40C9?style=for-the-badge&logo=github&logoColor=white" alt="Gana Planet source is private"/>
+  </a>
 </p>
 
 ## 📊 GitHub Analytics
