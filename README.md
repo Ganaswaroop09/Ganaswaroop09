@@ -52,6 +52,16 @@ Personal game project in development.
   <a href="https://github.com/Ganaswaroop09"><img src="assets/link-private.svg" alt="Gana Planet source is private"/></a>
 </p>
 
+### Gana AI
+
+An Android AI assistant with a floating bubble, voice commands, on-screen understanding and synced chat history.
+
+<sub>Kotlin · Jetpack Compose · Firebase · Gemini API</sub>
+
+<p>
+  <a href="https://github.com/Ganaswaroop09/gana-ai"><img src="assets/link-view.svg" alt="View Gana AI source on GitHub"/></a>
+</p>
+
 ---
 
 ### G I T H U B   A N A L Y T I C S
